@@ -8,5 +8,4 @@ export default [
   { label: '苹果 ID 指南', url: '/apple-id/' },
   { label: '免费节点', url: '/free-nodes/' },
   { label: '关于我们', url: '/about/' },
-  { label: '联系我们', url: '/contact/' },
 ];

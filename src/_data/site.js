@@ -7,8 +7,6 @@ export default {
   language: 'zh-CN',
   locale: 'zh_CN',
   author: '机场图编辑部',
-  telegram: '@rumors6688',
-  telegramUrl: 'https://t.me/rumors6688',
   assetVersion: '20261016-ai-directory',
   currentYear: new Date().getFullYear(),
   defaultSchemaJson: JSON.stringify({

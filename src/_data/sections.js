@@ -17,10 +17,10 @@ export default [
     ],
     keywordGroups: airportKeywords,
     providers: [
-      { name: '光年梯', mark: '光', label: '本站主推 · 推广链接', featured: true, price: '¥18 / 月', traffic: '120G / 月', line: 'IEPL 专线', coupon: 'GNT80', description: '18 元月付提供 120G 流量，在当前候选项中流量更充足；IEPL 专线定位适合重视晚高峰连续性、日常视频与多场景使用的读者。', reviewUrl: '/blog/guangnianti-review/', url: 'https://Rumors.gntaff.com/#/?code=Mclks3w5' },
       { name: '云图机场', mark: '云', label: '推广链接', price: '¥18 / 月', traffic: '100G / 月', line: 'IEPL 专线', coupon: 'yt88', description: '18 元月付提供 100G 流量，采用 IEPL 专线定位，适合流量需求适中、希望兼顾线路与预算的用户。', reviewUrl: '/blog/yuntu-review/', url: 'https://super.ytjcok.org/#/register?code=COsTypDq' },
-      { name: '鲲鹏加速', mark: '鲲', label: '推广链接', price: '¥12 / 月', traffic: '以服务页为准', line: '直连线路', coupon: '暂无', description: '12 元月付，是价格更低的直连机场候选项。优势是入门成本较低，实际高峰表现更依赖所在地与运营商路由。', reviewUrl: '/blog/kunpeng-review/', url: 'https://kunpengjiasu.com/#/register?code=Yd7XpCEQ' },
       { name: '瞬云机场', mark: '瞬', label: '推广链接', price: '¥18 / 月', traffic: '100G / 月', line: 'IPLC 专线', coupon: '20OFF', description: '18 元月付提供 100G 流量，采用 IPLC 专线定位，适合看重线路连续性、办公与日常流媒体体验的用户。', reviewUrl: '/blog/shunyun-review/', url: 'https://ddd.jichang.best/#/register?code=SWAVvMOV' },
+      { name: '光年梯', mark: '光', label: '本站主推 · 推广链接', featured: true, price: '¥18 / 月', traffic: '120G / 月', line: 'IEPL 专线', coupon: 'GNT80', description: '18 元月付提供 120G 流量，在当前候选项中流量更充足；IEPL 专线定位适合重视晚高峰连续性、日常视频与多场景使用的读者。', reviewUrl: '/blog/guangnianti-review/', url: 'https://Rumors.gntaff.com/#/?code=Mclks3w5' },
+      { name: '鲲鹏加速', mark: '鲲', label: '推广链接', price: '¥12 / 月', traffic: '以服务页为准', line: '直连线路', coupon: '暂无', description: '12 元月付，是价格更低的直连机场候选项。优势是入门成本较低，实际高峰表现更依赖所在地与运营商路由。', reviewUrl: '/blog/kunpeng-review/', url: 'https://kunpengjiasu.com/#/register?code=Yd7XpCEQ' },
       { name: '边界云', mark: '边', label: '推广链接', price: '¥15 / 月', traffic: '以服务页为准', line: '以服务页为准', coupon: '暂无', description: '15 元月付的机场候选项。当前流量、线路、节点和设备限制请进入服务页面后核验。', url: 'https://www.bianjiecloud.com/r/GCYFYL' },
     ],
     faqs: [
@@ -102,12 +102,12 @@ export default [
       { title: '隐私与账号安全', description: '避免提交敏感资料，检查数据保留、训练使用和团队权限设置。', url: '/about/' },
       { title: '费用比较方法', description: '比较免费额度、订阅费用、使用限制和团队协作成本。', url: '/compare/' },
       { title: '跨设备工作流', description: '规划桌面端、移动端和浏览器之间的资料同步与权限。', url: '/blog/airport-device-platform-guide/' },
-      { title: '提交工具或勘误', description: '通过 Telegram 提交工具资料、更新信息或错误反馈。', url: '/contact/' },
+      { title: '工具选择清单', description: '从任务匹配、费用、隐私和持续可用性四个维度进行比较。', url: '/compare/' },
     ],
     faqs: [
       { question: 'AI 工具推荐会只看热门程度吗？', answer: '不会。更重要的是任务匹配、结果质量、隐私设置、费用和持续可用性。' },
       { question: '为什么同一 AI 工具在不同地区体验不同？', answer: '服务地区政策、网络路由、账号状态和功能灰度可能不同，应以工具官方说明与实际账户状态为准。' },
-      { question: '可以提交希望收录的工具吗？', answer: '可以，通过 Telegram @rumors6688 提交工具名称、官方地址、适用场景和希望补充的信息。' },
+      { question: '如何判断一个 AI 工具是否值得使用？', answer: '先确认任务匹配度，再比较结果质量、隐私设置、费用、地区限制和持续可用性。' },
     ],
   },
   {
@@ -140,7 +140,7 @@ export default [
       { title: '登录与退出注意事项', description: '不要在 iCloud 主账号中登录来历不明的共享凭据。', url: '/apple-id/#directory' },
       { title: '常见错误处理', description: '从网络、账号状态、地区设置和付款方式依次检查。', url: '/apple-id/#directory' },
       { title: '账号恢复', description: '优先使用 Apple 官方恢复流程，不向第三方提供验证码。', url: '/apple-id/#directory' },
-      { title: '提交问题', description: '提供错误提示和系统版本，不要发送账号密码、验证码或付款信息。', url: '/contact/' },
+      { title: '排查记录', description: '记录错误提示、系统版本和操作步骤，排查时不要暴露账号密码、验证码或付款信息。', url: '/apple-id/#directory' },
     ],
     faqs: [
       { question: '本站会发布免费共享苹果 ID 和密码吗？', answer: '不会。公开共享凭据可能导致隐私泄露、设备锁定、账号争夺和资金风险。' },
@@ -159,7 +159,7 @@ export default [
       { title: '客户端安全检查', description: '只从可信来源获取客户端，并保留系统和浏览器安全设置。', url: '/blog/client-checklist/' },
       { title: '节点失效排查', description: '检查订阅更新时间、节点状态、客户端日志和本地网络。', url: '/blog/airport-troubleshooting/' },
       { title: '付费与免费方案比较', description: '从稳定性、支持、隐私和维护成本比较不同选择。', url: '/blog/airport-pricing-guide/' },
-      { title: '报告失效或风险', description: '提交资源地址和发现时间，不要发送个人订阅或账号凭据。', url: '/contact/' },
+      { title: '失效核验清单', description: '检查资源时间、客户端日志和本地网络，不要暴露个人订阅或账号凭据。', url: '/blog/airport-troubleshooting/' },
     ],
     faqs: [
       { question: '免费节点适合长期使用吗？', answer: '通常不适合。公开资源容易拥堵、失效，运营和日志情况也可能不透明。' },
@@ -203,7 +203,7 @@ export default [
     faqs: [
       { question: '品牌资料页是否等于推荐？', answer: '不等于。资料收录用于集中整理信息，是否包含推广关系会单独标注。' },
       { question: '为什么不直接复制服务方宣传？', answer: '宣传信息需要核验，并与实际测试、限制条件和风险提示分开呈现。' },
-      { question: '如何提交品牌资料更新？', answer: '通过 Telegram @rumors6688 提交页面地址、需要修改的位置和可核验来源。' },
+      { question: '品牌资料如何保持更新？', answer: '易变信息会根据服务方公开页面和可核验资料修订，阅读时应同时查看页面更新时间与第三方最新条款。' },
     ],
   },
   {
@@ -227,21 +227,21 @@ export default [
   },
   {
     slug: 'about', title: '关于我们', eyebrow: 'About Jichangtu', icon: 'sparkles',
-    description: '了解机场图的内容原则、更新机制、推广标注、隐私边界与联系渠道。',
+    description: '了解机场图的内容原则、更新机制、推广标注、隐私边界与站点说明。',
     intro: '机场图是面向中文用户的网络工具与数字生活内容站。我们希望用温和、清晰、可持续维护的方式整理复杂信息，让读者在看到推荐之前先理解选择条件、风险与限制。',
-    highlights: ['读者问题优先', '推广关系透明', '错误可反馈、内容可修订'],
+    highlights: ['读者问题优先', '推广关系透明', '内容持续修订'],
     entries: [
       { title: '内容原则', description: '先回答问题，再提供延伸阅读；不使用无法核验的绝对化承诺。', url: '/about/#directory' },
       { title: '编辑流程', description: '整理搜索意图、核对资料、建立结构、加入内链并进行构建检查。', url: '/about/#directory' },
       { title: '更新机制', description: '对价格、入口、软件版本和平台规则等易变信息标记更新时间。', url: '/about/#directory' },
       { title: '推广说明', description: '带推广参数的外部链接会明确标注，读者不因此支付额外费用。', url: '/about/#directory' },
-      { title: '勘误与合作', description: '提交页面地址、问题位置和可核验资料，便于快速处理。', url: '/contact/' },
+      { title: '修订机制', description: '结合公开资料、更新时间和核验结果持续修订易变内容。', url: '/about/#directory' },
       { title: '免责声明', description: '本站内容用于信息整理，不构成对第三方服务的持续可用性承诺。', url: '/about/#directory' },
     ],
     faqs: [
       { question: '机场图是什么类型的网站？', answer: '这是一个中文内容站，主要整理机场选择、客户端教程、故障排查、数字工具和相关基础知识。' },
       { question: '推广链接会影响内容结论吗？', answer: '推广关系会明确标注，内容仍应保留选择条件、限制、风险提示和可核验信息。' },
-      { question: '如何联系机场图？', answer: '通过 Telegram @rumors6688 联系，可用于勘误、资料更新、收录建议和合作沟通。' },
+      { question: '站内内容会如何更新？', answer: '价格、入口、软件版本和平台规则等易变信息会结合公开资料与核验结果持续修订。' },
     ],
   },
 ];
