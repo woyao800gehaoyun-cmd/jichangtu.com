@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "jichangtu-com",
+  "account_id": "19e6836c4915a533cf53b481371c6eab",
   "compatibility_date": "2026-10-06",
   "assets": {
     "directory": "./_site",
